@@ -1,12 +1,12 @@
 # Jaiydev Gupta
 
-Software engineer focused on agent infrastructure, applied AI systems, and privacy-aware developer tooling.
+Software engineer focused on agent infrastructure, applied AI systems.
 
 I build practical systems around modern AI: local model runtimes, agent CI workflows, computer-use harnesses, evaluation pipelines, and backend services that are designed to be measured, tested, and deployed.
 
 ## Current Focus
 
-- Local and on-prem model deployment with ONNX Runtime and Python
+- Local and on-prem model deployment
 - Agent safety, privacy filtering, and CI guardrails
 - Performance benchmarking for model-backed services
 - Computer-use agents and automation harnesses
