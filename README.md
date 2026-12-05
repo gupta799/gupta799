@@ -1,44 +1,16 @@
+<img align="right" src="assets/binary-portrait.jpg" width="144" height="144" alt="Grayscale pixel portrait of Jaiydev Gupta">
+
 # Jaiydev Gupta
 
-Software engineer focused on agent infrastructure, applied AI systems.
+I'm a Staff Software Engineer in Applied AI at Verifi, a Visa company. I build tools for engineers working with AI agents in payments and security. The question that drives my work is **how do we know an agent's change actually worked?**
 
-I build practical systems around modern AI: local model runtimes, agent CI workflows, computer-use harnesses, evaluation pipelines, and backend services that are designed to be measured, tested, and deployed.
+At Visa, I built VVAH's agentic backend and led its fix-validation work. I've also worked on modernizing a payments codebase with more than 10 million lines of legacy code. On a migration, I start by finding the systems that depend on the old behavior. Then I change one boundary and run a check that could prove my change wrong.
 
-## Current Focus
+## Selected work
 
-- Local and on-prem model deployment
-- Agent safety, privacy filtering, and CI guardrails
-- Performance benchmarking for model-backed services
-- Computer-use agents and automation harnesses
-- Distributed backend systems and applied machine learning workflows
+- **VVAH.** An open-source security agent system. My work connects what the agent found, what it changed, and what an engineer can verify. [Visa’s repository](https://github.com/visa/visa-vulnerability-agentic-harness)
+- **PQC Migration.** A portable skill for post-quantum migration. It surfaced separate image-signing and mobile-signing keys in GOV.UK infrastructure and seven classical TLS listener declarations in public AWS templates. [Skill and 13-second demo](https://github.com/gupta799/pqc-migration)
+- **MerchantOS.** A simulated storefront where commerce agents attempt a purchase. The run records what the agent saw and did so a merchant can diagnose where checkout broke. [MerchantOS](https://github.com/gupta799/MerchantOS)
+- **DevTrace.** Local command-level telemetry for developer and agent workflows. It records what ran, how long it took, and where it failed. [DevTrace](https://github.com/gupta799/dev-trace)
 
-## Selected Work
-
-| Project | Description | Stack |
-| --- | --- | --- |
-| [agentci-privacy-filter-harness](https://github.com/gupta799/agentci-privacy-filter-harness) | On-prem privacy filtering harness for agent workflows using OpenAI's privacy filter model, ONNX Runtime, and MLPerf-style benchmarking. | Python, ONNX Runtime, FastAPI, MLPerf LoadGen |
-| [MerchantOS](https://github.com/gupta799/MerchantOS) | Computer-use harness for simulating agentic commerce environments for merchants. | Python |
-| [Agent-containers](https://github.com/gupta799/Agent-containers) | Experiments around containerized agent execution environments. | Python |
-| [dev-trace](https://github.com/gupta799/dev-trace) | Developer tracing and observability experiments for AI-assisted workflows. | Python |
-| [LLMFinetuning](https://github.com/gupta799/LLMFinetuning) | Fine-tuning experiments for language models across supervised and unsupervised workflows. | Jupyter Notebook, Python |
-| [JaiydevRAG](https://github.com/gupta799/JaiydevRAG) | RAG experiments exploring retrieval patterns, vector indexes, and AI application architecture. | Python |
-
-## Technical Areas
-
-**AI and agents:** LLM workflows, token classification, RAG, fine-tuning, privacy filtering, local inference, agent evaluation
-
-**Backend systems:** Python, Go, FastAPI, distributed systems, containerized services, CI workflows
-
-**Data and infrastructure:** Spark, Hadoop, vector search, benchmarking, observability, deployment automation
-
-## Writing
-
-I write about agent infrastructure, local model deployment, privacy filtering, and practical AI systems on Substack:
-
-[jaiydev.substack.com](https://jaiydev.substack.com)
-
-## Contact
-
-- Email: [jaiydev799@hotmail.com](mailto:jaiydev799@hotmail.com)
-- GitHub: [@gupta799](https://github.com/gupta799)
-
+I spoke with the Visa team about what we learned from agent-led security reviews at OWASP Global AppSec USA. I also write about building and measuring applied AI systems. [OWASP session](https://owaspglobalappsecusa2026.sched.com/event/2VvPw/when-finding-bugs-is-the-easy-part-lessons-from-an-agentic-vulnerability-harness) · [Substack](https://jaiydev.substack.com) · [Email](mailto:jaiydev799@hotmail.com)
