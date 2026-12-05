@@ -1,4 +1,3 @@
-<img align="right" src="assets/binary-portrait.jpg" width="144" height="144" alt="Grayscale pixel portrait of Jaiydev Gupta">
 
 # Jaiydev Gupta
 
